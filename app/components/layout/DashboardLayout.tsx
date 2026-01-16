@@ -74,7 +74,7 @@ export default function DashboardLayout({
       </header>
 
       {/* Main content area */}
-      <div className="flex flex-1 min-h-0 gap-2">
+      <div className="flex flex-1 min-h-0">
         {/* Side Menu */}
         <aside className="shrink-0">
           <SideMenu
